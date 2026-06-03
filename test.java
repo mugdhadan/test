@@ -1,0 +1,9 @@
+public class test {
+    public static void main(String[]args){
+        System.out.println(addSum(4,5));
+    }
+
+    public static int addSum(int int1, int int2){
+        return int1 + int2;
+    }
+}
